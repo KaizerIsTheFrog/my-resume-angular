@@ -1,0 +1,13 @@
+<h1>My Hobbies</h1>
+
+@for (hobby of hobbies; track hobby.name) {
+  <section class="card hobby">
+    <span class="icon">{{ hobby.icon }}</span>
+    <div>
+      <h2>{{ hobby.name }}</h2>
+      <p>{{ hobby.description }}</p>
+    </div>
+  </section>
+}
+
+<p class="placeholder">[Edit these hobbies in src/app/pages/hobbies/hobbies.ts]</p>

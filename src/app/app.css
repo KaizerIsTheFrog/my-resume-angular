@@ -1,0 +1,35 @@
+nav {
+  text-align: center;
+  padding: 16px 0 8px;
+  font-size: 1.1rem;
+}
+
+nav a {
+  color: darkblue;
+  text-decoration: none;
+  padding: 4px 10px;
+  border-radius: 4px;
+}
+
+nav a:hover {
+  background: #e6e9ff;
+}
+
+/* routerLinkActive marks the current page */
+nav a.active {
+  background: darkblue;
+  color: #fff;
+}
+
+main {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+footer {
+  text-align: center;
+  color: #777;
+  font-size: 0.85rem;
+  margin: 40px 0 20px;
+}

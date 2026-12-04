@@ -1,0 +1,20 @@
+.contact {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.contact th,
+.contact td {
+  text-align: left;
+  padding: 10px 8px;
+  border-bottom: 1px solid #eee;
+}
+
+.contact th {
+  width: 120px;
+  color: darkblue;
+}
+
+.contact a {
+  color: darkblue;
+}

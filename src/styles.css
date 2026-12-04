@@ -1,1 +1,40 @@
-/* You can add global styles to this file, and also import other style files */
+/* Global styles (carried over from Tutorial 11: Hello STTPK3123 SQM) */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #222;
+  line-height: 1.6;
+  background: #fafbff;
+}
+
+h1 {
+  text-align: center;
+  color: darkblue;
+  margin-top: 40px;
+  font-family: Arial, sans-serif;
+}
+
+h2 {
+  color: darkblue;
+  border-bottom: 2px solid #dde1ff;
+  padding-bottom: 4px;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #dde1ff;
+  margin: 0;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #e3e6f5;
+  border-radius: 8px;
+  padding: 16px 20px;
+  margin: 16px 0;
+}
+
+.placeholder {
+  color: #b00;
+  font-style: italic;
+}

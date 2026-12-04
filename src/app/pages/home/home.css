@@ -1,0 +1,19 @@
+.intro {
+  text-align: center;
+  color: #555;
+}
+
+.skills {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.skills li {
+  background: #e6e9ff;
+  color: darkblue;
+  padding: 4px 12px;
+  border-radius: 16px;
+}

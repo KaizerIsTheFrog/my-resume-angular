@@ -1,0 +1,26 @@
+<h1>Hello STTPK3123 SQM</h1>
+<p class="intro">Welcome to my resume website.</p>
+
+<section class="card">
+  <h2>About Me</h2>
+  <p>
+    Hi, I'm <strong class="placeholder">[Your Name]</strong>, a Computer Science student
+    who enjoys building web and software applications.
+  </p>
+</section>
+
+<section class="card">
+  <h2>Education</h2>
+  <ul>
+    <li><strong>Bachelor of Computer Science</strong> &mdash; <span class="placeholder">[University, years]</span></li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2>Skills</h2>
+  <ul class="skills">
+    @for (skill of skills; track skill) {
+      <li>{{ skill }}</li>
+    }
+  </ul>
+</section>
